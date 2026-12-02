@@ -1,0 +1,6 @@
+@SifreYonetimAPI_HostAddress = http://localhost:5294
+
+GET {{SifreYonetimAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
