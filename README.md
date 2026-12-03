@@ -1,8 +1,8 @@
-# Password Management API
+# 🔐 Password Management API
 
-A secure password management system developed using **ASP.NET Core 8 Web API**. The application provides centralized management of users, companies, credentials, devices, and platforms through a RESTful API and a web interface.
+A secure password management system developed using **ASP.NET Core 8 Web API**. The application provides centralized management of users, companies, credentials, devices, and platforms through a RESTful API and a web-based interface.
 
-## Technologies
+## 🛠️ Technologies Used
 
 - **Language:** C#
 - **Framework:** ASP.NET Core 8 Web API
@@ -12,7 +12,7 @@ A secure password management system developed using **ASP.NET Core 8 Web API**. 
 - **Password Hashing:** BCrypt
 - **Frontend:** HTML, CSS, JavaScript
 
-## Features
+## ✨ Features
 
 - User management
 - Company management
@@ -23,9 +23,9 @@ A secure password management system developed using **ASP.NET Core 8 Web API**. 
 - JWT-based authentication
 - Role-based authorization
 - Logging and activity tracking
-- Web-based interface
+- Web-based user interface
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 SifreYonetimAPI/
@@ -41,7 +41,7 @@ SifreYonetimAPI/
 └── SifreYonetimAPI.csproj
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -63,17 +63,11 @@ SifreYonetimAPI/
    cd SifreYonetimAPI
    ```
 
-3. Create your local configuration file by copying the example:
+3. Copy `appsettings.example.json` and rename the copy to `appsettings.json`.
 
-   ```text
-   appsettings.example.json
-   ```
+4. Update the database connection string and configure your own JWT and encryption keys.
 
-   Rename the copied file to `appsettings.json`.
-
-4. Update the database connection string and configure your own encryption and JWT keys in `appsettings.json`.
-
-5. Restore the project dependencies:
+5. Restore dependencies:
 
    ```bash
    dotnet restore
@@ -91,16 +85,17 @@ SifreYonetimAPI/
    dotnet run
    ```
 
-## Security
+## 🔒 Security
 
 - Sensitive configuration files are excluded from version control.
-- The repository does not contain real database credentials or secret keys.
+- Real database credentials and secret keys are not included in the repository.
 - Developers must configure their own local connection strings and security keys.
-- Password hashing and JWT-based authentication are used to improve application security.
+- BCrypt is used for password hashing.
+- JWT-based authentication and role-based authorization are implemented.
 
-## Development
+## 🎓 Internship Project
 
-This project was developed as part of an internship project at **Evant Teknoloji**.
+This project was developed as part of an internship at **Evant Teknoloji**.
 
 It provided practical experience in RESTful API development, database management, authentication, authorization, and backend software development.
 
